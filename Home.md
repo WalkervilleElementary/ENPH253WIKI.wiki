@@ -2,6 +2,6 @@
 
 #### Table of Content
 
-[Lab 1](#Lab_1)
+[Lab 1](#Lab-1)
 
 # Lab 1
