@@ -10,14 +10,14 @@ Tools that can be helpful [cpplint](https://github.com/google/styleguide/tree/gh
 
 #### Table of Contents
 
-- [General Information](#General-Information)
-    - [Naming Scheme](#Naming-Scheme)
-    - [Project Tree](#Project-Tree)
-- [Common Mistakes](#Common-Mistakes)
-    - [Bracket Placement for Keywords](#Bracket-Placement-for-Keywords)
-    - [Header Guard](#Header-Guard)
-    - [Marcos](#Macros)
-    - [Namespaces](#Namespaces)
+- [General Information](#general-information)
+    - [Naming Scheme](#naming-scheme)
+    - [Project Tree](#project-tree)
+- [Common Mistakes](#common-mistakes)
+    - [Bracket Placement for Keywords](#bracket-placement-for-keywords)
+    - [Header Guard](#header-guard)
+    - [Marcos](#macros)
+    - [Namespaces](#namespaces)
 
 ---
 
