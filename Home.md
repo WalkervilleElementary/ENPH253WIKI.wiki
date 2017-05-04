@@ -2,10 +2,10 @@
 
 #### Table of Content
 
-- [Labs](#Labs)
-    - [Lab 1](#Lab-1)
-- [References](#References)
-    - [Code Style Guidelines](#Code-Style-Guidelines)
+- [Labs](#labs)
+    - [Lab 1](#lab-1)
+- [References](#references)
+    - [Code Style Guidelines](#code-style-guidelines)
     - [Enph Labs](http://projectlab.engphys.ubc.ca/enph-253-2016)
 
 --------
